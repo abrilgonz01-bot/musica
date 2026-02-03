@@ -1,0 +1,47 @@
+.mp3-container {
+    position: relative;
+    width: fit-content;
+    margin: auto;
+}
+
+.mp3-base {
+    width: 450px; /* Ajusta según el tamaño de tu imagen */
+    display: block;
+}
+
+/* Pantalla a la IZQUIERDA */
+.screen-area {
+    position: absolute;
+    top: 20%;
+    left: 8%;  /* Ajusta para que caiga en tu pantalla */
+    width: 35%; 
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    font-family: 'Courier New', monospace;
+    text-align: center;
+    color: #222;
+    pointer-events: none;
+}
+
+/* Botones a la DERECHA */
+.buttons-area {
+    position: absolute;
+    top: 25%;
+    right: 10%; /* Ajusta para que caiga sobre tus botones */
+    width: 40%;
+    height: 30%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hit-area {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 0, 0, 0); /* Cambia a 0.3 para verlos mientras ajustas */
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
